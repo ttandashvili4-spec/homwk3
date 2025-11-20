@@ -1,0 +1,51 @@
+body{
+    background-color: rgb(225, 239, 252);
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.big{
+    background-color: white;
+    width: 250px;
+    height: 380px;
+    border-radius: 10px;
+
+
+}
+
+.b1{
+    background-color: green;
+    width: 250px;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+h2{
+    margin-left: 10px;
+
+}
+
+p{
+    margin-left: 10px;
+}
+
+.lm{
+    width: 200px;
+    height: 43px;
+    background-color: green;
+    margin-left: 25px;
+    border-radius: 5px;
+    
+}
+
+h3{
+    color: white;
+    text-align: center;
+    padding: 10px 10px;
+    
+}
